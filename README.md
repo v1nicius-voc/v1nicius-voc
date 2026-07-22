@@ -2,7 +2,7 @@
 
 **`Computer Science Major`**
 
-My name is Vinicius de Oliveira Carvalho. I am a 20-year-old Computer Science student at **UFSM (Federal University of Santa Maria) in Brazil**. 
+My name is Vinicius de Oliveira Carvalho. I am a 20-year-old Computer Science student at **UFSM (Universidade Federal de Santa Maria) in Brazil**. 
 
 Currently, I work as a Mobile Developer, but my technical background expands into Fullstack Development. Additionally, I am currently studying Machine Learning to integrate data-driven solutions into my software engineering workflow. 
 
